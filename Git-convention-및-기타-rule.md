@@ -1,4 +1,4 @@
-# **Git Commit Message Rule**
+## **Git Commit Message Rule**
 
 ### **Format: < type > commit message(최대한 자세하게, 한글로)**
 
@@ -14,7 +14,7 @@
 - **test** : 테스트 코드 수정에 대한 커밋
 
 ## 폴더 구조
-![Uploading folder.png…]()
+![folder](https://user-images.githubusercontent.com/89531122/191323440-b8851b58-e0ee-439b-a5e4-c50252274fec.png)
 
 ## 주말 코드리뷰
 
