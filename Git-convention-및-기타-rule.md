@@ -12,8 +12,7 @@
 - **style** : 코드 스타일 혹은 포맷 등에 관 한 커밋
 - **refactor** : 코드 리팩토링에 대한 커밋
 - **test** : 테스트 코드 수정에 대한 커밋
-
-![깃_로그.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6acc437e-b130-423d-a32b-c03a34ac9a0e/%EA%B9%83_%EB%A1%9C%EA%B7%B8.png)
+![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6acc437e-b130-423d-a32b-c03a34ac9a0e/%EA%B9%83_%EB%A1%9C%EA%B7%B8.png)
 
 ## 폴더 구조
 
